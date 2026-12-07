@@ -1,0 +1,14 @@
+
+# Compiled Java files
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Build output
+out/
+target/
+
+# VS Code
+.vscode/
