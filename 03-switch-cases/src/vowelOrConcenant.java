@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class vowelOrConcenant {
-    static void main() {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a character to check vowel or consonant: ");
         char  ch = sc.nextLine().charAt(0);

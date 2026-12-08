@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class guessTheNumber {
-    static void main() {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int comp = (int)((Math.random() * 100) + 1);
         int user = 0;
