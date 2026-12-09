@@ -10,11 +10,11 @@ public class LeftAngleTriangle {
         sc.close();
 
         for (int i = 1; i <=n; i++) {
-            for (int j = n - i; j > 0; j--) {
+            for (int j = 1; j<=n-i; j++) {
                 System.out.print("  ");
             }
 
-            for (int k = 1; k <= i; k++) {
+            for (int j = 1; j <= i; j++) {
                 System.out.print(" *");
             }
             
