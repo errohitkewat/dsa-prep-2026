@@ -7,6 +7,8 @@ public class InvertedRightAngleTriangle {
         System.out.print("Enter a number to print pattern: ");
         int n = sc.nextInt();
 
+        sc.close();
+
         for (int i = n; i > 0; i--) {
             for (int j = i; j > 0; j--) {
                 System.out.print("* ");
