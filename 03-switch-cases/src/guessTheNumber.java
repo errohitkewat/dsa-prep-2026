@@ -7,6 +7,8 @@ public class guessTheNumber {
         int user = 0;
         int attempts = 5;
 
+        sc.close();
+
         while(comp != user) {
             attempts--;
 

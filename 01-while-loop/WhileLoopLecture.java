@@ -86,7 +86,6 @@ public class WhileLoopLecture {
 
 
 
-
-        
+        sc.close();
     }
 }

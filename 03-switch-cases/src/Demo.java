@@ -7,6 +7,8 @@ public class Demo {
         System.out.print("Enter a number to find the day: ");
         int n = sc.nextInt();
 
+        sc.close();
+
         String ans = switch(n) {
             case 1 -> {
                 yield "Monday";

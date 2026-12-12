@@ -5,6 +5,8 @@ public class calculateArea {
         Scanner sc = new Scanner(System.in);
         String shape = sc.nextLine();
 
+        sc.close();
+
         switch (shape) {
             case "circle" -> {
                 double radius = sc.nextDouble();

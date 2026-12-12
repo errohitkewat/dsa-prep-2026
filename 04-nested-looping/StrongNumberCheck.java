@@ -8,6 +8,8 @@ public class StrongNumberCheck {
         int copy = num;
         int sum = 0;
 
+        sc.close();
+
         while (num > 0) {
             int digit = num % 10;
             int fact = 1;
