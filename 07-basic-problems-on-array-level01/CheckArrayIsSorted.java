@@ -1,0 +1,16 @@
+
+public class CheckArrayIsSorted {
+    public static void main(String[] args) {
+        int[] arr = { 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+        boolean isSorted = true;
+
+        for (int i = 0; i < arr.length - 1; i++) {
+            if (arr[i + 1] < arr[i]) {
+                isSorted = false;
+                break;
+            }
+        }
+
+        System.out.println(isSorted ? "Sorted" : "Not Sorted");
+    }    
+}
