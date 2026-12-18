@@ -6,7 +6,6 @@ public class LeftRotationByK {
         Scanner sc = new Scanner(System.in);
 
         int arr[] = { 10, 20, 30, 40, 50 };
-        int count = 0;
 
         int k = sc.nextInt();
         k = k % arr.length;
