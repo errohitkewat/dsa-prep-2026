@@ -6,8 +6,8 @@ public class MoveAllZerosToLeftSideByTwoPointer {
 
         int j = 0;
 
-        for (int i = 0; i < arr.length; i++) {
-            if (arr[i] == 0) {
+        for (int i = 1; i < arr.length; i++) {
+            if (arr[j] > arr[i]) {
                 int temp = arr[j];
                 arr[j] = arr[i];
                 arr[i] = temp;
