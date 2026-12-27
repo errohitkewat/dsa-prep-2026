@@ -17,7 +17,7 @@ public class Lecture {
         int last = arr.length - 1;
         
         while (first <= last) {
-            int mid = (first + last) / 2;
+            int mid = first + (last - first) / 2;
 
             if (target == arr[mid]) {
                 return mid;
@@ -30,7 +30,7 @@ public class Lecture {
         return -1;
     }
 
-    
+
     public static void main(String[] args) {
         int arr[] = { 10, 20, 30, 40, 50, 60, 70, 80 };
         int target = 40;
